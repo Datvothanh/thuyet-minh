@@ -1,4 +1,17 @@
 {
   "format": 1,
-  "packs": {}
+  "packs": {
+    "netflix:81042820": {
+      "source": "netflix",
+      "movieId": "81042820",
+      "title": "Một bộ phim Minecraft",
+      "asset": "netflix-81042820.tmpack",
+      "path": "packs/netflix-81042820.tmpack",
+      "size": 10028320,
+      "sha256": "562072ca11fb1918eb013975b5bcc116448b3060728343fcfea680bf90cdcb38",
+      "cues": 1463,
+      "voice": "Thục Đoan",
+      "updatedAt": "2026-12-03T13:53:22Z"
+    }
+  }
 }
