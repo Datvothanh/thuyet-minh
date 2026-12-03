@@ -1,1 +1,130 @@
-<!doctype html><meta charset="utf-8"><title>Thuyết minh</title><p>Đang dựng.</p>
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thuyết minh AI · Nghe phim Netflix có thuyết minh tiếng Việt</title>
+<meta name="description" content="Một nút trên thanh dấu trang: mở phim trên Netflix, bấm nút, nghe thuyết minh tiếng Việt khớp từng câu.">
+<link rel="preload" href="fonts/BeVietnamPro-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <a class="brand" href="./"><span class="brand__mark" aria-hidden="true"></span>Thuyết minh AI</a>
+    <nav class="top__nav" aria-label="Mục trên trang">
+      <a href="#cach-dung">Cách dùng</a>
+      <a href="#phim">Danh sách phim</a>
+      <a href="#can-biet">Cần biết</a>
+    </nav>
+  </header>
+
+  <p class="mobile-note" role="note">Trang này dành cho <strong>máy tính</strong>: nút thuyết minh chạy trên Chrome, Edge hoặc Cốc Cốc trên máy tính, chưa dùng được trên điện thoại hay máy tính bảng.</p>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <h1 id="hero-title">Nghe phim Netflix có thuyết minh tiếng Việt</h1>
+        <p class="hero__lead">Một nút trên thanh dấu trang: mở phim, bấm nút, giọng Việt đọc khớp từng câu thoại và tiếng phim tự nhỏ lại khi có lời. Không cần cài gì.</p>
+        <div class="bm-wrap">
+          <a class="bm" data-bookmarklet href="javascript:(function(){if(window.__tmWeb){window.__tmWeb.toggle();return;}var s=document.createElement('script');s.src='https://datvothanh.github.io/thuyet-minh/'+'tm.js?v='+Date.now();(document.head||document.documentElement).appendChild(s);})();" title="Kéo lên thanh dấu trang"><span class="bm__icon" aria-hidden="true"></span>Thuyết minh AI</a>
+          <p class="bm-wrap__how"><span class="drag-arrow" aria-hidden="true"></span>Kéo nút này lên thanh dấu trang</p>
+        </div>
+        <p class="bm-hint" data-bm-hint role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <div class="art-browser">
+          <div class="art-browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">netflix.com/watch/…</span></div>
+          <div class="art-browser__marks"><span class="mark-chip is-live"><i class="chip-icon"></i>Thuyết minh AI</span><span class="mark-ghost"></span><span class="mark-ghost short"></span></div>
+          <div class="art-player">
+            <div class="art-card">
+              <div class="art-card__head"><span class="dot"></span>Thuyết minh AI<span class="art-card__off">Tắt</span></div>
+              <p class="art-card__status">Đang thuyết minh Chị em kế</p>
+              <div class="art-card__level"><span>Tiếng phim khi đọc</span><b>25%</b><span class="track"><span class="fill"></span></span></div>
+            </div>
+            <div class="art-sub">
+              <span class="eq"><i></i><i></i><i></i></span>
+              <span class="art-sub__line">“Chị đã hứa sẽ quay lại mà.”</span>
+            </div>
+            <div class="art-progress"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" id="cach-dung" aria-labelledby="steps-title">
+      <h2 id="steps-title">Ba bước, một lần cài</h2>
+      <ol class="steps__list">
+        <li class="step">
+          <div class="step__art" aria-hidden="true">
+            <div class="mini-browser">
+              <div class="mini-browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="url"></span></div>
+              <div class="mini-browser__marks"><span class="mark-slot"></span><span class="mark-ghost"></span><span class="mark-ghost short"></span></div>
+              <div class="mini-browser__body">
+                <span class="mark-chip is-drag"><i class="chip-icon"></i>Thuyết minh AI</span>
+                <span class="cursor"></span>
+              </div>
+            </div>
+          </div>
+          <h3><span class="step__n">1</span>Kéo nút lên thanh dấu trang</h3>
+          <p>Giữ chuột trên nút <b>Thuyết minh AI</b> ở trên rồi thả vào thanh dấu trang. Không thấy thanh này? Bấm <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>B</kbd> để hiện.</p>
+        </li>
+        <li class="step">
+          <div class="step__art" aria-hidden="true">
+            <div class="mini-browser">
+              <div class="mini-browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">netflix.com/watch/…</span></div>
+              <div class="mini-browser__marks"><span class="mark-chip"><i class="chip-icon"></i>Thuyết minh AI</span><span class="mark-ghost"></span></div>
+              <div class="mini-browser__body is-movie">
+                <span class="play"></span>
+                <span class="scrub"><span></span></span>
+              </div>
+            </div>
+          </div>
+          <h3><span class="step__n">2</span>Mở phim trên Netflix</h3>
+          <p>Đăng nhập Netflix bằng tài khoản của bạn và mở một phim có trong danh sách bên dưới, như khi xem bình thường.</p>
+        </li>
+        <li class="step">
+          <div class="step__art" aria-hidden="true">
+            <div class="mini-browser">
+              <div class="mini-browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">netflix.com/watch/…</span></div>
+              <div class="mini-browser__marks"><span class="mark-chip is-press"><i class="chip-icon"></i>Thuyết minh AI</span><span class="mark-ghost"></span></div>
+              <div class="mini-browser__body is-movie">
+                <span class="mini-card"><span class="dot"></span><span class="lines"><i></i><i class="short"></i></span></span>
+                <span class="eq"><i></i><i></i><i></i></span>
+              </div>
+            </div>
+          </div>
+          <h3><span class="step__n">3</span>Bấm nút và nghe</h3>
+          <p>Một khung nhỏ hiện ở góc trên bên phải rồi tự thu gọn khi bạn xem. Bấm <b>Tắt</b> trên khung, hoặc bấm nút lần nữa, để trả lại tiếng phim như cũ.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="movies" id="phim" aria-labelledby="movies-title">
+      <div class="movies__head">
+        <h2 id="movies-title">Phim đã có thuyết minh</h2>
+        <p class="movies__count" data-movies-count></p>
+      </div>
+      <p class="movies__state" data-movies-state>Đang tải danh sách phim…</p>
+      <ul class="movies__list" data-movies></ul>
+    </section>
+
+    <section class="notes" id="can-biet" aria-labelledby="notes-title">
+      <h2 id="notes-title">Cần biết</h2>
+      <ul class="notes__list">
+        <li><b>Cần tài khoản Netflix riêng.</b> Thuyết minh AI chỉ thêm giọng đọc, không cho xem phim miễn phí.</li>
+        <li><b>Chạy trên máy tính:</b> Chrome, Edge hoặc Cốc Cốc. Điện thoại và máy tính bảng chưa dùng được.</li>
+        <li><b>Không cần cài gì.</b> Nút chỉ chạy khi bạn bấm, trên đúng trang Netflix đang mở; tắt đi là trang trở lại như cũ.</li>
+        <li><b>Đã cài tiện ích Thuyết minh AI?</b> Tiện ích tự lo phần thuyết minh, không cần nút này.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Thuyết minh AI · chữ Be Vietnam Pro (giấy phép <a href="fonts/OFL.txt">SIL OFL</a>)</p>
+  </footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>
